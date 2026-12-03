@@ -108,12 +108,12 @@ github.com/lestrrat-go/httpcc v1.0.1 h1:ydWCStUeJLkpYyjLDHihupbn2tYmZ7m22BGkcvZZ
 github.com/lestrrat-go/httpcc v1.0.1/go.mod h1:qiltp3Mt56+55GPVCbTdM9MlqhvzyuL6W/NMDA8vA5E=
 github.com/lestrrat-go/httprc/v3 v3.0.6 h1:4FpLQ18KK/ypPbVU3NLWJNRvH3kcYiqKqWfKGqNWxxI=
 github.com/lestrrat-go/httprc/v3 v3.0.6/go.mod h1:mSMtkZW92Z98M5YoNNztbRGxbXHql7tSitCvaxvo9l0=
-github.com/lestrrat-go/jwx/v3 v3.5.0 h1:WzuqKER/oiRY5u3F4/vsAxWa0du7iPZgU6eaGIu8e+E=
-github.com/lestrrat-go/jwx/v3 v3.5.0/go.mod h1:mzfcBCmZLHWNnQ1ae6CpVQfNZmW7A4K/HoisUutp4tc=
+github.com/lestrrat-go/jwx/v3 v3.5.1 h1:/uhYM2ZDaX77u3hz5Et7fMpeByppzqNvzMno53wC+Ds=
+github.com/lestrrat-go/jwx/v3 v3.5.1/go.mod h1:mzfcBCmZLHWNnQ1ae6CpVQfNZmW7A4K/HoisUutp4tc=
 github.com/lestrrat-go/option/v2 v2.0.0 h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLOcID3Ss=
 github.com/lestrrat-go/option/v2 v2.0.0/go.mod h1:oSySsmzMoR0iRzCDCaUfsCzxQHUEuhOViQObyy7S6Vg=
-github.com/line/line-bot-sdk-go/v8 v8.23.0 h1:Yw+6RjCmVvZdKX+0H/ZeWIoTqYFFk8WojGB5qYuAafo=
-github.com/line/line-bot-sdk-go/v8 v8.23.0/go.mod h1:WCVmO0tLqNcNZMu3Vldsg6CgXikjVOkzgZzWDENJ+Zo=
+github.com/line/line-bot-sdk-go/v8 v8.24.0 h1:Q7O2cBgQcSMclmq/JXqP7/qR6qBXDtyoXgzdKxGC918=
+github.com/line/line-bot-sdk-go/v8 v8.24.0/go.mod h1:WCVmO0tLqNcNZMu3Vldsg6CgXikjVOkzgZzWDENJ+Zo=
 github.com/makiuchi-d/gozxing v0.1.2-0.20230218072048-d8563176fedd h1:SCT/G62vUDPEf1D8Wr2KY4fUZxMAJqe8wtCJIyhWGbw=
 github.com/makiuchi-d/gozxing v0.1.2-0.20230218072048-d8563176fedd/go.mod h1:eRIHbOjX7QWxLIDJoQuMLhuXg9LAuw6znsUtRkNw9DU=
 github.com/pingcap/errors v0.11.4 h1:lFuQV/oaUMGcD2tqt+01ROSmJs75VG1ToEOkZIZ4nE4=

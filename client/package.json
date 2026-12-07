@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
-    "@bufbuild/buf": "^1.75.0",
+    "@bufbuild/buf": "^1.76.0",
     "@bufbuild/protoc-gen-es": "^2.16.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

@@ -6,7 +6,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-GO_VERSION="1.27.4"
+GO_VERSION="1.27.5"
 GCLOUD_DIR="${HOME}/google-cloud-sdk"
 
 echo "==> Ensuring Go ${GO_VERSION}"

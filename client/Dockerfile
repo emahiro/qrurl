@@ -1,5 +1,5 @@
 # build environment
-FROM node:26-alpine as react-build
+FROM node:26.15.1-alpine as react-build
 WORKDIR /app
 COPY . ./
 COPY .env ./.env
